@@ -16,3 +16,5 @@ rosbridge是在linux下的，对大小写敏感。而win对大小写敏感。这
 # 上结论了
 ws服务器安装在windows下，则nginx.conf `proxy_set_header Connection 'upgrade';` 没有问题
 ws服务器安装在linux下，则nginx.conf `proxy_set_header Connection 'Upgrade';`
+
+但是，后来又发现问题，并不是这个大小写的问题，而是 `proxy_pass http://you_ws_server/` 最后那个'/'很重要，反复测试后，发现必须要用'/' 方可正常访问ws，否则，会报404
