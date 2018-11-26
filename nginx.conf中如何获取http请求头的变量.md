@@ -1,0 +1,3 @@
+$http_host 则是读取请求头header里面的key，所有请求头里面的key再nginx里面都可以通过小写和下划线来让nginx读取。
+
+例如header里面的Host就能转成$http_host, user_agent可以转成$http_user_agent。
