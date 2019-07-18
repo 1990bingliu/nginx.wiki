@@ -1,13 +1,13 @@
 ## 各种服务器并发能力对比
 
-### Nginx
+### 1、Nginx
 官方测试能够支撑5万并发连接，在实际生产环境中跑到2——3万并发连接数。
 
 在3万并发连接数下，开启的10个nginx进程才消耗150M内存（150*10=150M）。
 
 Nginx是万级别的并发量
 
-### apache、Tomcat
+### 2、apache、Tomcat
 Apache的优点
 1、rewrite ，比nginx 的rewrite 强大；
 
@@ -21,7 +21,7 @@ Apache的优点
 
 apache是百级别的并发量，一个apache请求需消耗20M左右的内存，200个请求同时并发则将近4G内存
 
-### LVS
+### 3、LVS
 LVS工作在第4层，不耗流量，可支持百万级的并发，负载均衡。
 
 LVS与Nginx+keepalived实现高并发高可用
