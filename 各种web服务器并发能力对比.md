@@ -8,9 +8,18 @@
 Nginx是万级别的并发量
 
 ### apache、Tomcat
+Apache的优点
+1、rewrite ，比nginx 的rewrite 强大；
+
+2、模块超多，基本想到的都可以找到；
+
+3、bug少 ，nginx的bug相对Apache较多；
+
+4、超稳定，最核心的区别在于apache是同步多进程模型，一个连接对应一个进程；nginx是异步的，多个连接（万级别）可以对应一个进程。
+
 由apache、Tomcat是应用级服务器，应用服务本身是耗资源的，仅只可支持200~500的并发
 
-apache是百级别的并发量
+apache是百级别的并发量，一个apache请求需消耗20M左右的内存，200个请求同时并发则将近4G内存
 
 ### LVS
 LVS工作在第4层，不耗流量，可支持百万级的并发，负载均衡。
