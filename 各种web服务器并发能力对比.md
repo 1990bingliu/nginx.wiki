@@ -5,8 +5,14 @@
 
 在3万并发连接数下，开启的10个nginx进程才消耗150M内存（150*10=150M）。
 
-### apache
+Nginx是万级别的并发量
 
+### apache、Tomcat
+由apache、Tomcat是应用级服务器，应用服务本身是耗资源的，仅只可支持200~500的并发
 
-### 
+apache是百级别的并发量
+
+### LVS
+LVS工作在第4层，不耗流量，可支持百万级的并发，负载均衡。
+
 LVS与Nginx+keepalived实现高并发高可用
